@@ -136,5 +136,6 @@ console is the way to end it.
 
 ## License
 
-Apache-2.0 ([LICENSE-APACHE](LICENSE-APACHE)) or MIT ([LICENSE-MIT](LICENSE-MIT)),
-at your option. Contributions are dual licensed as above unless stated otherwise.
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under the [MIT + NO CLAUDE License (`MITNC-1.0`)](https://github.com/the-shop/mitnc): MIT-style terms for everyone except Anthropic, PBC. See [`LICENSE`](LICENSE).
